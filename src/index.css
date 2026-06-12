@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+* {
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: larger;
+}
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: teal;
+}
